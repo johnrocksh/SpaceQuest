@@ -1,0 +1,41 @@
+{
+  "": {
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/master.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/Enemy.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Enemy.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Enemy.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Enemy~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Enemy.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/Game.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Game.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Game.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Game~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Game.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/Levels.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Levels.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Levels.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Levels~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Levels.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/Player.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Player.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Player.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Player~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Player.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/Utils.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Utils.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Utils.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Utils~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/Utils.swiftdeps"
+  },
+  "/Users/ivansevcenco/WORK/SpaceQuest/Sources/SpaceQuest/main.swift": {
+    "dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/main.d",
+    "object": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/main.swift.o",
+    "swiftmodule": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/ivansevcenco/WORK/SpaceQuest/.build/arm64-apple-macosx/debug/SpaceQuest.build/main.swiftdeps"
+  }
+}
